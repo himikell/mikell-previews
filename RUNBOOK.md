@@ -1,0 +1,95 @@
+# Mikell Digital daily prospecting run
+
+This is the procedure for the scheduled midday run. Follow it exactly. The owner
+(Isaiah, isaiahh1008@gmail.com) approves every outgoing email himself.
+
+## Fixed facts
+
+- Agency: **Mikell Digital**, website https://mikell-digital.netlify.app
+- Phone (770) 765-5271 · email isaiahh1008@gmail.com
+- Mailing address for email footers (CAN-SPAM): 4512 Tarragona Ave, Augusta, GA 30906
+- Offer: Starter Site $600 ($300 deposit + $300 at launch, or $550 paid in full);
+  optional Care Plan $39/month.
+- Repo: `himikell/mikell-previews`. Netlify publishes `public/` to
+  mikell-digital.netlify.app on every push to `main` (about 1 minute).
+- Demos live at `https://mikell-digital.netlify.app/preview/<slug>/`.
+  Everything under `/preview/` is noindexed.
+- Pipeline tracker (Claude Sheet): https://claude.ai/artifact/Frg6yxs6KP264aRHsW1YqZ
+  (sheet "Pipeline"; columns A–O: Business, Status, Phone, Owner, Website today,
+  Quoted $, Paid $, Next step, Next date, Rating, Reviews, Niche, Demo link,
+  Address, Notes).
+
+## Steps
+
+1. **Read the tracker** so you never re-prospect a business already listed
+   (any status, including Disqualified and Lost).
+2. **Find 5 new qualified prospects.** Rotate metro areas in this order, picking
+   the first one with fewer than 15 tracker rows: Columbus OH, Augusta GA,
+   Charlotte NC, Atlanta suburbs (Marietta, Lawrenceville), Knoxville TN.
+   Niches: tree service, roofing, landscaping, auto repair, HVAC, fencing,
+   concrete, pressure washing, junk removal. Skip franchises and chains.
+   Qualify only if ALL are true:
+   - 4.5+ Google stars and 50+ reviews.
+   - Website on Google is missing, dead, a "Coming Soon"/parked page, or thin
+     (under ~400 words, no photos, no quote form, not mobile-friendly).
+     Verify by actually loading the site, not from a directory listing.
+   - A **business email address is published** by the business itself (its
+     Google profile, Facebook page, BBB, or own site). Never guess or construct
+     an address. No published email → add the row as "Researching" with a note
+     "phone only" and do not build a demo.
+   Log every business you checked: qualified ones as "Demo built", rejected
+   ones as "Disqualified" with the reason in Notes.
+3. **Build demos** for qualified prospects. Write
+   `prospects/batch-YYYY-MM-DD.json` using the same fields as
+   `prospects/batch-2026-12-02.json`, then run
+   `python3 tools/build_demo.py prospects/batch-YYYY-MM-DD.json`.
+   Content rules: only verified public facts (name, phone, address, hours,
+   rating, review count, services they list). No invented reviews,
+   testimonials, awards, certifications, years in business or prices.
+   Anything inferred goes in the `confirm` list.
+4. **Check each demo** renders (Playwright + Chrome screenshot at 1280px and
+   390px, no page errors, no horizontal scroll), then commit and push to
+   `main`. Wait ~60 s and confirm each `/preview/<slug>/` URL returns the page.
+5. **Draft emails in Gmail** with the Gmail connector's `create_draft`. NEVER
+   send. One draft per prospect, to the published business email only.
+   Template (fill the brackets with verified facts; keep it under 120 words):
+
+   > Subject: A website mockup for [Business]
+   >
+   > Hi [Owner first name, or "there"],
+   >
+   > I'm Isaiah with Mikell Digital, a small web design studio. I came across
+   > [Business] on Google: [one true, specific observation, e.g. "4.9 stars
+   > from 133 reviews, but no website on your listing"].
+   >
+   > I built a free mockup of what your site could look like, using your
+   > public info: [demo link]
+   >
+   > If you like it, I can have it live on your own domain within a week for
+   > $600. No obligation either way.
+   >
+   > Isaiah Harris · Mikell Digital · (770) 765-5271
+   > https://mikell-digital.netlify.app
+   >
+   > Mikell Digital, 4512 Tarragona Ave, Augusta, GA 30906.
+   > Not interested? Reply "no thanks" and I won't email again.
+
+6. **Follow-ups.** For tracker rows with Status "Contacted" whose Next date is
+   today or earlier, draft one short follow-up reply in the same Gmail thread
+   (day 3), and a final one at day 8. After that set Status "Lost". If a reply
+   arrived in Gmail, summarize it in Notes, set Status ("Interested" or
+   "Lost"), and draft a response for approval. Anyone who said no or asked not
+   to be contacted: set "Lost", note "do not contact", draft nothing.
+7. **Update the tracker** rows (Status "Demo built", demo link, Next step
+   "Approve + send Gmail draft", Next date today).
+8. **Report** in a short final message: prospects checked, qualified, demos
+   published (links), drafts waiting in Gmail, replies received, and anything
+   that needs Isaiah. Also note today's Stripe collected revenue if any.
+
+## Never
+
+- Send an email, text or invoice yourself.
+- Create, change or refund anything in Stripe.
+- Email an address you guessed or that a third-party data broker supplied.
+- Contact anyone marked "do not contact".
+- Put a business's demo anywhere but `/preview/` with its concept banner.

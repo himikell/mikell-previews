@@ -1,0 +1,101 @@
+[
+ {
+  "slug": "trappers-tree-service",
+  "name": "Trapper's Tree Service",
+  "phone": "(614) 527-8733",
+  "address": "6159 Middlebury Dr W, Worthington, OH 43085",
+  "rating": "4.9", "review_count": "133",
+  "hours_short": "Open 24 hours, 7 days",
+  "hours": [["Monday – Sunday", "Open 24 hours"]],
+  "areas": ["Worthington", "Upper Arlington", "Columbus", "Dublin", "Clintonville"],
+  "colors": {"brand": "#1f4d2b", "brand2": "#2f6b3a", "accent": "#f2b632"},
+  "hero_icon": "tree",
+  "eyebrow": "Worthington · Columbus · 24/7",
+  "headline": "Tree down? We pick up the phone, day or night.",
+  "lead": "Tree removal, trimming and storm cleanup across Central Ohio, with careful crews and clean job sites.",
+  "cta_word": "Get a free quote",
+  "services_title": "Tree care, start to finish",
+  "services_sub": "From one overgrown limb to a full removal next to the house.",
+  "services": [
+   {"icon": "storm", "name": "Emergency storm response", "desc": "Fallen and split trees cleared fast, around the clock."},
+   {"icon": "saw", "name": "Tree removal", "desc": "Controlled removals close to homes, fences and power lines."},
+   {"icon": "leaf", "name": "Trimming & pruning", "desc": "Shaping, clearance and dead-wood removal that keeps trees healthy."},
+   {"icon": "shield", "name": "Storm damage paperwork", "desc": "Help documenting damage for your insurance claim."}
+  ],
+  "why_sub": "What homeowners mention most in their reviews.",
+  "why": [
+   {"icon": "clock", "title": "Fast response", "text": "Same-day visits after storms are common."},
+   {"icon": "home", "title": "Respect for your property", "text": "Smaller plants, fences and sheds protected during the job."},
+   {"icon": "star", "title": "4.9 stars, 133 reviews", "text": "A long record of Central Ohio homeowners."}
+  ],
+  "gallery": ["storm removal", "crane / climbing job", "before & after trim", "clean-up"],
+  "form_hint": "Tree size, location, anything hanging over the house…",
+  "confirm": ["Service area towns (inferred from listings in Worthington and Upper Arlington)", "Whether insurance-claim help is something Tom wants advertised", "Preferred business name: Trapper's Tree Service vs. Whole Tree Care by Trapper's", "Logo and real job photos"]
+ },
+ {
+  "slug": "all-hours-automotive",
+  "name": "All Hours Automotive Repair",
+  "phone": "(614) 419-2395",
+  "address": "2386 Wood Ave, Columbus, OH 43221",
+  "rating": "4.8", "review_count": "156",
+  "hours_short": "Mon–Wed 9–5 · Thu 9–4:30",
+  "hours": [["Monday – Wednesday", "9:00 AM – 5:00 PM"], ["Thursday", "9:00 AM – 4:30 PM"], ["Friday – Sunday", "Closed"]],
+  "areas": ["Upper Arlington", "Grandview", "Clintonville", "Columbus"],
+  "colors": {"brand": "#15202e", "brand2": "#2a3d55", "accent": "#ff8a3d"},
+  "hero_icon": "wrench",
+  "eyebrow": "Imports & domestic · Columbus",
+  "headline": "Dealer-level repair. Without the dealer markup.",
+  "lead": "Honest diagnosis and repair for imported and domestic vehicles, from oil changes to full suspension rebuilds.",
+  "cta_word": "Book a visit",
+  "services_title": "What we work on",
+  "services_sub": "Daily drivers and performance imports alike.",
+  "services": [
+   {"icon": "gauge", "name": "Diagnostics", "desc": "Hard-to-find problems, including electrical drains dealers missed."},
+   {"icon": "car", "name": "Suspension & steering", "desc": "Inspections through full rebuilds and alignment."},
+   {"icon": "wrench", "name": "Maintenance", "desc": "Oil changes, tires and scheduled service."},
+   {"icon": "shield", "name": "Restoration & custom", "desc": "Restoration and customizing work, by appointment."}
+  ],
+  "why_sub": "Why drivers stay for years.",
+  "why": [
+   {"icon": "shield", "title": "A+ BBB rating", "text": "A track record you can check."},
+   {"icon": "star", "title": "4.8 stars, 156 reviews", "text": "Repeat customers bringing car after car."},
+   {"icon": "gauge", "title": "Straight answers", "text": "You hear what's wrong and what it costs before work starts."}
+  ],
+  "gallery": ["shop front", "bay / lift", "recent European car", "team"],
+  "form_hint": "Year, make, model, what's going on…",
+  "confirm": ["Headline 'without the dealer markup' (paraphrases customer reviews; owner must be comfortable with a price comparison)", "Friday hours (Google shows closed; other directories show open)", "Whether towing (BM Towing) should be listed", "Restoration/custom work still offered", "Owner name and photos"]
+ },
+ {
+  "slug": "pitzers-landscaping",
+  "name": "Pitzer's Landscaping",
+  "phone": "(614) 471-3062",
+  "address": "3554 Westerville Rd, Columbus, OH 43224",
+  "rating": "4.9", "review_count": "59",
+  "hours_short": "Mon–Sat 8–5",
+  "hours": [["Monday – Saturday", "8:00 AM – 5:00 PM"], ["Sunday", "Closed"]],
+  "areas": ["Columbus", "Clintonville", "Westerville", "Central Ohio"],
+  "colors": {"brand": "#2d5a1e", "brand2": "#4c7a2c", "accent": "#e9d36b"},
+  "hero_icon": "leaf",
+  "eyebrow": "Family owned since 1991",
+  "headline": "The lawn you've been trying to grow for years.",
+  "lead": "Landscape design, lawn replacement, topsoil and grading for Central Ohio homes, from a family business since 1991.",
+  "cta_word": "Free estimate",
+  "services_title": "From bare dirt to a yard you use",
+  "services_sub": "We handle everything from design to grading and seeding.",
+  "services": [
+   {"icon": "home", "name": "Residential landscape design", "desc": "Beds, plantings and layouts matched to your site and budget."},
+   {"icon": "leaf", "name": "Lawn replacement", "desc": "Full renovations with sod or seed."},
+   {"icon": "soil", "name": "Topsoil installation", "desc": "Old dirt out, healthy topsoil in, seeded and ready."},
+   {"icon": "grade", "name": "Grading", "desc": "Fix slopes that send water toward your foundation."}
+  ],
+  "why_sub": "Thirty-plus years of Central Ohio yards.",
+  "why": [
+   {"icon": "home", "title": "Family owned since 1991", "text": "The owner is on your job, not just the estimate."},
+   {"icon": "star", "title": "4.9 stars, 59 reviews", "text": "Homeowners who'd hire us again."},
+   {"icon": "leaf", "title": "Free estimates", "text": "Clear pricing before anything starts."}
+  ],
+  "gallery": ["regraded yard", "new sod", "bed install", "before & after"],
+  "form_hint": "Yard size, drainage issues, what you'd like it to look like…",
+  "confirm": ["Owner-on-site claim (based on reviews naming Norm)", "Service towns", "Project photos (current site has few)"]
+ }
+]

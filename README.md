@@ -1,6 +1,9 @@
-# Mikell Digital site
+# Mikell Digital
 
-Published by Netlify to https://mikell-digital.netlify.app
+Netlify publishes `public/` to https://mikell-digital.netlify.app on every push to `main`.
 
-- `index.html`: the Mikell Digital agency site.
-- `preview/<business-slug>/index.html`: concept demos for prospects. Everything under `/preview/` is hidden from search engines (`_headers`, `robots.txt`) and each demo carries a "concept preview, not affiliated" banner.
+- `public/index.html`: the agency site.
+- `public/preview/<slug>/`: concept demos for prospects (noindexed via `public/_headers` and `public/robots.txt`).
+- `tools/build_demo.py <batch.json>`: builds demos from verified prospect data.
+- `prospects/`: one JSON file per batch, plus details each owner must confirm before launch.
+- `RUNBOOK.md`: the daily prospecting procedure.
