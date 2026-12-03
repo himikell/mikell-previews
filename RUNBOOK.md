@@ -19,6 +19,27 @@ This is the procedure for the scheduled midday run. Follow it exactly. The owner
   Quoted $, Paid $, Next step, Next date, Rating, Reviews, Niche, Demo link,
   Address, Notes).
 
+## Dashboard approvals (read these first)
+
+Isaiah approves, edits or denies drafts on the dashboard
+(https://claude.ai/artifact/W6wEnb3AqucseWeEF4m78o). Its buttons send or delete
+the Gmail draft and save a record. Before step 1:
+
+- Read his decisions with the artifact database tools: `db_list` on artifact
+  `ebad2a47-7d54-4350-83d2-71ed8b37ba2c`, collection
+  `data/users/u_WHCJwssmLcvmIq5uMOwrPw/outreach/decisions`. Each row has
+  `action` ("sent" or "denied"), `business`, `to`, `day`.
+- **Denied:** set that business's tracker row to Status "Lost", Notes
+  "denied by Isaiah on <day>". Never draft to it or its address again.
+- **Sent:** set Status "Contacted", Next step "Follow-up 1 (day 3)", Next date
+  three business days after `day`.
+- Also check Gmail `in:sent subject:"website mockup"` for anything he sent
+  straight from Gmail and update those rows the same way.
+
+Every outreach subject must contain the words "website mockup" (the template
+already does; follow-ups reply in the same thread). That is how the dashboard
+finds the drafts.
+
 ## Steps
 
 1. **Read the tracker** so you never re-prospect a business already listed
