@@ -32,6 +32,17 @@ draft; Deny renames the draft's subject to start with "[DENIED]". Before step 1:
 - **Sent:** search Gmail `in:sent subject:"website mockup"`. For each business
   whose row is still "Demo built", set Status "Contacted", Next step
   "Follow-up 1 (day 3)", Next date three business days after the sent date.
+- **Emails from Isaiah's calls:** the dashboard's call desk creates a draft
+  when an owner gives Isaiah their email on the phone. If a "website mockup"
+  draft's body contains "[DEMO LINK", that business has no demo yet: build its
+  demo (step 4), commit, verify it loads, then `update_draft` to replace the
+  whole bracketed placeholder with the demo URL. Set the row to "Demo built",
+  put the address in Notes as "email given by owner on call". Do not send it;
+  Isaiah approves it on the dashboard. The dashboard refuses to send a draft
+  that still has the placeholder.
+- **Phone-only rows:** a business with a phone but no published email stays
+  "Researching" with Notes starting "phone only" and Next step "Call". That puts
+  it on Isaiah's call desk. Don't guess or scrape an email for it.
 
 Every outreach subject must contain the words "website mockup" (the template
 already does; follow-ups reply in the same thread). That is how the dashboard
