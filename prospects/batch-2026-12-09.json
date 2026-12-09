@@ -1,0 +1,35 @@
+[
+ {
+  "slug": "geoffs-mobile-auto-repair",
+  "name": "Geoff's Mobile Auto Repair",
+  "phone": "(704) 236-5670",
+  "address": "6018 McDaniel Ln, Unit B, Charlotte, NC 28213",
+  "rating": "4.7", "review_count": "146",
+  "hours_short": "Tue–Sat 9–7",
+  "hours": [["Tuesday – Saturday", "9:00 AM – 7:00 PM"], ["Sunday – Monday", "Closed"]],
+  "areas": ["Charlotte", "Greater Charlotte area"],
+  "colors": {"brand": "#17212f", "brand2": "#2b3d57", "accent": "#f5a623"},
+  "hero_icon": "wrench",
+  "eyebrow": "Mobile mechanic · Charlotte, NC",
+  "headline": "If it has an engine, we can fix it.",
+  "lead": "Mobile auto repair across Greater Charlotte: diagnostics, brakes, suspension, electrical and more.",
+  "cta_word": "Book a repair",
+  "services_title": "What we fix",
+  "services_sub": "Everyday repairs and hard-to-find problems.",
+  "services": [
+   {"icon": "gauge", "name": "Engine diagnostics", "desc": "Find out what's really wrong before you spend money on parts."},
+   {"icon": "car", "name": "Brakes & suspension", "desc": "Brake, steering and suspension repair."},
+   {"icon": "bolt", "name": "Electrical & charging", "desc": "Electrical diagnosis, batteries, alternators and starters."},
+   {"icon": "wrench", "name": "Engine & transmission work", "desc": "Engine and transmission repair and installs, plus pre-purchase inspections."}
+  ],
+  "why_sub": "What drivers mention most in their reviews.",
+  "why": [
+   {"icon": "star", "title": "4.7 stars, 146 reviews", "text": "Charlotte drivers who keep coming back."},
+   {"icon": "shield", "title": "Straight answers", "text": "Reviewers call out honest diagnosis and fair prices."},
+   {"icon": "clock", "title": "Quick turnaround", "text": "Fast replies to texts and quick repairs are a common theme."}
+  ],
+  "gallery": ["mobile service truck", "driveway repair", "engine bay", "Geoff at work"],
+  "form_hint": "Year, make, model, what's going on, where the car is…",
+  "confirm": ["Address: Google shows 6018 McDaniel Ln Unit B (Google About text says ZIP 28214); Wix site shows 6014 McDaniel Lane Unit N", "Hours: Google shows Tue–Sat 9–7; Wix site says open 24/7", "Whether to show the street address at all (mobile service)", "Service area towns beyond Charlotte", "Owner name (reviews name Geoff, and Tim as Geoff's dad)", "Logo and real job photos"]
+ }
+]

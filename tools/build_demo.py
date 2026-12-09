@@ -141,7 +141,7 @@ footer{{background:#111;color:#bbb;padding:36px 20px;font-size:14px}} footer .wr
  <form id="quote" onsubmit="event.preventDefault();this.querySelector('.note').textContent='Demo only: on the live site this request goes straight to your phone and inbox.'">
   <h2 style="margin:0">{e(p['cta_word'])}</h2>
   <label>Name<input required placeholder="Your name"></label>
-  <label>Phone<input required type="tel" placeholder="(614) 555-0100"></label>
+  <label>Phone<input required type="tel" placeholder="{e(p['phone'][:5])} 555-0100"></label>
   <label>What do you need?<select>{options}<option>Something else</option></select></label>
   <label>Details<textarea rows="3" placeholder="{e(p['form_hint'])}"></textarea></label>
   <button class="btn" type="submit">Send request</button>

@@ -19,3 +19,12 @@ Confirm with owner before going live:
 - Service towns
 - Project photos (current site has few)
 
+## Geoff's Mobile Auto Repair
+Confirm with owner before going live:
+- Address: Google shows 6018 McDaniel Ln Unit B (Google About text says ZIP 28214); Wix site shows 6014 McDaniel Lane Unit N
+- Hours: Google shows Tue–Sat 9–7; Wix site says open 24/7
+- Whether to show the street address at all (mobile service)
+- Service area towns beyond Charlotte
+- Owner name (reviews name Geoff, and Tim as Geoff's dad)
+- Logo and real job photos
+
