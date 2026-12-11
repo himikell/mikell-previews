@@ -1,0 +1,35 @@
+[
+ {
+  "slug": "knox-pro-powerwash",
+  "name": "Knox Pro Powerwash",
+  "phone": "(865) 242-2193",
+  "address": "Knoxville, TN",
+  "rating": "5.0", "review_count": "108",
+  "hours_short": "Call or request a quote to schedule",
+  "hours": [["Scheduling", "Call (865) 242-2193 or request a quote"]],
+  "areas": ["Knoxville", "Knoxville area"],
+  "colors": {"brand": "#0f2f4a", "brand2": "#1b5a80", "accent": "#5fd0f3"},
+  "hero_icon": "home",
+  "eyebrow": "Pressure & soft washing · Knoxville, TN",
+  "headline": "A cleaner house, roof and driveway.",
+  "lead": "Pressure and soft washing for homes across Knoxville: siding, roofs, gutters, concrete, decks and fences.",
+  "cta_word": "Get a quote",
+  "services_title": "What we clean",
+  "services_sub": "The right pressure for every surface outside your home.",
+  "services": [
+   {"icon": "home", "name": "House washing", "desc": "Soft washing for siding and exterior walls."},
+   {"icon": "shield", "name": "Roof cleaning", "desc": "Roof soft washing, plus gutter cleaning."},
+   {"icon": "grade", "name": "Driveways & sidewalks", "desc": "Concrete cleaning for driveways, sidewalks and walkways."},
+   {"icon": "leaf", "name": "Decks, patios & fences", "desc": "Cleaning for decks, patios and fences."}
+  ],
+  "why_sub": "What Knoxville homeowners can count on.",
+  "why": [
+   {"icon": "star", "title": "5.0 stars, 108 reviews", "text": "Rated by Knoxville customers on Google."},
+   {"icon": "bolt", "title": "Pressure or soft wash", "text": "Both methods, matched to the surface being cleaned."},
+   {"icon": "clock", "title": "One call, whole exterior", "text": "House, roof, gutters, concrete, decks and fences."}
+  ],
+  "gallery": ["house wash before/after", "roof soft wash", "driveway before/after", "deck or fence"],
+  "form_hint": "Address or area, what needs cleaning, approximate size…",
+  "confirm": ["Google rating 5.0 / 108 reviews taken from Lantern directory (labelled Google): confirm on Google Maps", "Hours (none published)", "Service area towns beyond Knoxville", "Whether to show a street address (Lantern lists 6010 Star Ray Ln, not used in demo)", "Owner name (not published; a testimonial mentions Josh)", "Logo, real before/after photos, any current discount"]
+ }
+]

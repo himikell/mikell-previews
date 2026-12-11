@@ -28,3 +28,12 @@ Confirm with owner before going live:
 - Owner name (reviews name Geoff, and Tim as Geoff's dad)
 - Logo and real job photos
 
+## Knox Pro Powerwash
+Confirm with owner before going live:
+- Google rating 5.0 / 108 reviews taken from Lantern directory (labelled Google): confirm on Google Maps
+- Hours (none published)
+- Service area towns beyond Knoxville
+- Whether to show a street address (Lantern lists 6010 Star Ray Ln, not used in demo)
+- Owner name (not published; a testimonial mentions Josh)
+- Logo, real before/after photos, any current discount
+
