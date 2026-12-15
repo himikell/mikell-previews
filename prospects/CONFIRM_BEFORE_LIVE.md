@@ -37,3 +37,12 @@ Confirm with owner before going live:
 - Owner name (not published; a testimonial mentions Josh)
 - Logo, real before/after photos, any current discount
 
+## Grind and Gone Stump Grinding
+Confirm with owner before going live:
+- Google rating 5.0 / 136 reviews taken from comparetreeservices.com (labelled Google; vicinopro shows 5.0/121): confirm on Google Maps
+- Address: site says Mint Hill, NC; directories list 5006 Hemby Commons Pkwy, Indian Trail; Angi lists Mint Hill. No street address used in demo
+- Service area towns beyond Mint Hill/Charlotte
+- Hours: contact page says Mon–Sat 8–8, Sun by appointment; homepage says call or text anytime
+- Owner name (not published by the business)
+- Logo, real before/after photos
+

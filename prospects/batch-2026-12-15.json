@@ -1,0 +1,36 @@
+[
+ {
+  "slug": "grind-and-gone-stump-grinding",
+  "name": "Grind and Gone Stump Grinding",
+  "phone": "(704) 361-0267",
+  "address": "Mint Hill, NC",
+  "rating": "5.0", "review_count": "136",
+  "hours_short": "Mon–Sat 8am–8pm · Sunday by appointment",
+  "hours": [["Monday – Saturday", "8am – 8pm"], ["Sunday", "By appointment"]],
+  "areas": ["Mint Hill", "Charlotte area"],
+  "colors": {"brand": "#2b2118", "brand2": "#5a3e26", "accent": "#e8a33d"},
+  "hero_icon": "saw",
+  "eyebrow": "Stump grinding & removal · Mint Hill, NC",
+  "headline": "Stumps ground down. Yard back.",
+  "lead": "Local stump grinding and stump removal, plus small tree, limb and shrub removal. Call or text for a free quote.",
+  "cta_word": "Get a free quote",
+  "services_title": "What we do",
+  "services_sub": "From one stump to a whole yard of them.",
+  "services": [
+   {"icon": "saw", "name": "Stump grinding", "desc": "Stumps ground down to surface level or 12–14\" below grade."},
+   {"icon": "tree", "name": "Small tree removal", "desc": "Trees taken down and removed safely from your property."},
+   {"icon": "storm", "name": "Downed limb removal", "desc": "Storm-damaged or unhealthy limbs cleared before they cause trouble."},
+   {"icon": "leaf", "name": "Shrubbery removal", "desc": "Shrubs of all types removed, whatever the number or size."},
+   {"icon": "soil", "name": "Gravel, mulch & dirt", "desc": "Delivered and spread where you need it."}
+  ],
+  "why_sub": "What Mint Hill and Charlotte homeowners can count on.",
+  "why": [
+   {"icon": "star", "title": "5.0 stars, 136 reviews", "text": "Rated by local customers on Google."},
+   {"icon": "clock", "title": "Six days a week", "text": "Monday to Saturday 8am–8pm, Sundays by appointment."},
+   {"icon": "bolt", "title": "Free quotes", "text": "Call or text a photo of the stump for a quick quote."}
+  ],
+  "gallery": ["stump before/after", "grinder on the job", "cleared yard", "mulch or gravel delivery"],
+  "form_hint": "Address, number of stumps, rough size, any photos…",
+  "confirm": ["Google rating 5.0 / 136 reviews taken from comparetreeservices.com (labelled Google; vicinopro shows 5.0/121): confirm on Google Maps", "Address: site says Mint Hill, NC; directories list 5006 Hemby Commons Pkwy, Indian Trail; Angi lists Mint Hill. No street address used in demo", "Service area towns beyond Mint Hill/Charlotte", "Hours: contact page says Mon–Sat 8–8, Sun by appointment; homepage says call or text anytime", "Owner name (not published by the business)", "Logo, real before/after photos"]
+ }
+]
