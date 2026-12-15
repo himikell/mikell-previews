@@ -1,0 +1,37 @@
+[
+ {
+  "slug": "star-northwest-auto-care",
+  "name": "Star & Northwest Auto Care",
+  "phone": "(614) 488-2966",
+  "address": "1900 Northwest Blvd, Columbus, OH 43212",
+  "rating": "4.7", "review_count": "185",
+  "hours_short": "Mon–Fri 8am–5pm",
+  "hours": [["Monday – Friday", "8:00 AM – 5:00 PM"], ["Saturday – Sunday", "Closed"]],
+  "areas": ["Upper Arlington", "Columbus"],
+  "colors": {"brand": "#12263f", "brand2": "#1f3f66", "accent": "#f2b632"},
+  "hero_icon": "wrench",
+  "eyebrow": "Family-owned auto repair · Upper Arlington",
+  "headline": "Your neighborhood shop at Star & Northwest.",
+  "lead": "Family owned and operated for over 30 years. Routine maintenance to major repairs, on all makes and models.",
+  "cta_word": "Book a visit",
+  "services_title": "What we work on",
+  "services_sub": "From oil changes to engine diagnostics, plus vintage vehicles.",
+  "services": [
+   {"icon": "gauge", "name": "Engine diagnostics & repair", "desc": "Engine diagnostics and repair, fuel injection, timing belts and tune-ups."},
+   {"icon": "car", "name": "Brakes, steering & suspension", "desc": "Brake repair, custom brake lines, alignments, CV joints and suspension repair."},
+   {"icon": "bolt", "name": "Electrical & A/C", "desc": "Electrical repair, batteries, alternators and air conditioning repair."},
+   {"icon": "wrench", "name": "Maintenance", "desc": "Oil changes, coolant flushes, belts and hoses, filters, tires and wiper blades."},
+   {"icon": "shield", "name": "Used vehicle inspections", "desc": "Know what you're buying before you buy it."},
+   {"icon": "home", "name": "Fleet maintenance", "desc": "A fleet maintenance program for local businesses."}
+  ],
+  "why_sub": "A long-standing Upper Arlington shop.",
+  "why": [
+   {"icon": "star", "title": "4.7 stars on Google", "text": "Rated by local drivers on Google."},
+   {"icon": "home", "title": "Family owned, 30+ years", "text": "Operated by the Parsons family at North Star and Northwest Blvd."},
+   {"icon": "car", "title": "All makes and models", "text": "Daily drivers, fleet vehicles and vintage cars."}
+  ],
+  "gallery": ["the shop at Star & Northwest", "service bays", "vintage car repair", "the team"],
+  "form_hint": "Year, make, model, and what's going on…",
+  "confirm": ["Google rating 4.7 / 185 reviews taken from columbustoprated.com (labelled Google; Birdeye counts 203 Google reviews, 4.6 across all sources): confirm on Google Maps", "Hours Mon–Fri 8–5 from Birdeye/directories; not published on their own site", "Owner name (not published; email contact is james@, a Birdeye review mentions Donn)", "Which email should receive form requests: info@ or james@starnorthwestauto.com", "Service area towns beyond Upper Arlington/Columbus", "Logo and real shop photos (current site uses stock photos)"]
+ }
+]

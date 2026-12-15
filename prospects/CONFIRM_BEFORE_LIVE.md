@@ -46,3 +46,12 @@ Confirm with owner before going live:
 - Owner name (not published by the business)
 - Logo, real before/after photos
 
+## Star & Northwest Auto Care
+Confirm with owner before going live:
+- Google rating 4.7 / 185 reviews taken from columbustoprated.com (labelled Google; Birdeye counts 203 Google reviews, 4.6 across all sources): confirm on Google Maps
+- Hours Mon–Fri 8–5 from Birdeye/directories; not published on their own site
+- Owner name (not published; email contact is james@, a Birdeye review mentions Donn)
+- Which email should receive form requests: info@ or james@starnorthwestauto.com
+- Service area towns beyond Upper Arlington/Columbus
+- Logo and real shop photos (current site uses stock photos)
+
