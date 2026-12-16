@@ -6,7 +6,7 @@ This is the procedure for the scheduled midday run. Follow it exactly. The owner
 ## Fixed facts
 
 - Agency: **Mikell Digital**, website https://mikell-digital.netlify.app
-- Phone (770) 765-5271 · email isaiahh1008@gmail.com
+- Phone (706) 294-9691 · email isaiahh1008@gmail.com
 - Mailing address for email footers (CAN-SPAM): 4512 Tarragona Ave, Augusta, GA 30906
 - Offer: Starter Site $600 ($300 deposit + $300 at launch, or $550 paid in full);
   optional Care Plan $39/month.
@@ -97,7 +97,7 @@ finds the drafts.
    > If you like it, I can have it live on your own domain within a week for
    > $600. No obligation either way.
    >
-   > Isaiah Harris · Mikell Digital · (770) 765-5271
+   > Isaiah Harris · Mikell Digital · (706) 294-9691
    > https://mikell-digital.netlify.app
    >
    > Mikell Digital, 4512 Tarragona Ave, Augusta, GA 30906.
