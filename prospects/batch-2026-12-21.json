@@ -1,0 +1,46 @@
+[
+ {
+  "slug": "dd-automotive-lancaster",
+  "name": "D&D Automotive Repair and Services",
+  "phone": "(740) 422-8628",
+  "address": "425 Hamburg Rd SW, Lancaster, OH 43130",
+  "rating": "4.5",
+  "review_count": "50",
+  "hours_short": "Mon–Fri 8am–6pm",
+  "hours": [
+   ["Monday – Friday", "8:00 AM – 6:00 PM"],
+   ["Saturday – Sunday", "Closed"]
+  ],
+  "areas": ["Lancaster", "Fairfield County"],
+  "colors": {"brand": "#1b2433", "brand2": "#2c3b52", "accent": "#e8503a"},
+  "hero_icon": "wrench",
+  "eyebrow": "Auto repair · Lancaster, Ohio",
+  "headline": "Lancaster auto repair, from oil changes to engine work.",
+  "lead": "Routine maintenance and inspections, brake repairs and engine diagnostics, on Hamburg Road in Lancaster.",
+  "cta_word": "Request an appointment",
+  "services_title": "What we work on",
+  "services_sub": "The services D&D lists today, with room to add more.",
+  "services": [
+   {"icon": "wrench", "name": "Maintenance & inspections", "desc": "Routine vehicle maintenance and inspections to keep your car running right."},
+   {"icon": "car", "name": "Brake repair", "desc": "Brake inspections, repairs and replacements."},
+   {"icon": "gauge", "name": "Engine diagnostics & repair", "desc": "Engine diagnostics, repairs and replacements."}
+  ],
+  "why_sub": "A local shop on Hamburg Road.",
+  "why": [
+   {"icon": "star", "title": "4.5 stars, 50 Google reviews", "text": "Rated by Lancaster-area drivers on Google."},
+   {"icon": "home", "title": "Locally owned", "text": "Run by owners Dawson & Shikara Danberry."},
+   {"icon": "clock", "title": "Weekday hours", "text": "Open Monday through Friday, 8 to 6."}
+  ],
+  "gallery": ["the shop on Hamburg Rd", "service bay", "the owners", "the team at work"],
+  "form_hint": "Year, make, model, and what's going on…",
+  "confirm": [
+   "Google rating 4.5 / 50 reviews taken from a Birdeye snapshot (all 50 from Google): confirm on Google Maps",
+   "Hours Mon–Fri 8–6 from Birdeye; not published on their own site",
+   "Owner names: site says 'Dawson & Shikara Danberry', BBB lists 'Shakira Danberry': confirm spelling",
+   "Business name: site also shows 'ProTech Auto Repair'; confirm which name to use",
+   "Service area towns beyond Lancaster",
+   "Full service list (site lists only maintenance/inspections, brakes, engine) and whether to mention the '20+ years experience' claim from their site",
+   "Logo and real shop photos (current site uses stock photos)"
+  ]
+ }
+]

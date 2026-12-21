@@ -55,3 +55,13 @@ Confirm with owner before going live:
 - Service area towns beyond Upper Arlington/Columbus
 - Logo and real shop photos (current site uses stock photos)
 
+## D&D Automotive Repair and Services
+Confirm with owner before going live:
+- Google rating 4.5 / 50 reviews taken from a Birdeye snapshot (all 50 from Google): confirm on Google Maps
+- Hours Mon–Fri 8–6 from Birdeye; not published on their own site
+- Owner names: site says 'Dawson & Shikara Danberry', BBB lists 'Shakira Danberry': confirm spelling
+- Business name: site also shows 'ProTech Auto Repair'; confirm which name to use
+- Service area towns beyond Lancaster
+- Full service list (site lists only maintenance/inspections, brakes, engine) and whether to mention the '20+ years experience' claim from their site
+- Logo and real shop photos (current site uses stock photos)
+
