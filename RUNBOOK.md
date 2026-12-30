@@ -43,6 +43,21 @@ draft; Deny renames the draft's subject to start with "[DENIED]". Before step 1:
 - **Phone-only rows:** a business with a phone but no published email stays
   "Researching" with Notes starting "phone only" and Next step "Call". That puts
   it on Isaiah's call desk. Don't guess or scrape an email for it.
+- **Website check before the call desk (strict):** Isaiah found that a call-desk
+  lead (Arbor Services Unlimited) already had a website. A missing website field
+  on Google is NOT proof of no website. Before a row goes to, or stays on, the
+  call desk, search the business name with its city, and its phone number, and
+  look at directory listings (Angi, HomeAdvisor, BBB, Yelp, Houzz,
+  thisoldhouse.com, todayshomeowner.com, serviceagent.ai, Facebook "About") for a
+  domain. If a domain is listed, try to load it. A working site that is decent →
+  set Disqualified, Notes "Has a website: <domain> (checked <date>)". A site that
+  is thin or broken → keep it, and describe it in "Website today". Also confirm
+  the Google review count still meets the rule.
+- **Backlog sweep (until done):** every run, recheck up to 20 "Researching"
+  call-desk rows whose Notes don't contain "Website rechecked", highest rating x
+  reviews first, using the check above. Append "Website rechecked <date>" to the
+  Notes of each row you keep. Report how many were rechecked and which ones you
+  disqualified.
 
 Every outreach subject must contain the words "website mockup" (the template
 already does; follow-ups reply in the same thread). That is how the dashboard
