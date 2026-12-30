@@ -47,6 +47,10 @@ def page(p):
     areas = "".join(f"<span>{e(a)}</span>" for a in p["areas"])
     gallery = "".join(
         f'<figure class="ph"><div>{icon(p["hero_icon"])}<em>Your photo: {e(g)}</em></div></figure>' for g in p["gallery"])
+    reviews = "".join(
+        f'<blockquote class="rv"><div class="stars">{icon("star")*5}</div><p>&ldquo;{e(r["text"])}&rdquo;</p><cite>{e(r["name"])} &middot; Google review</cite></blockquote>'
+        for r in p.get("reviews", []))
+    reviews_sec = (f'<section id="reviews"><div class="wrap"><h2>What customers say</h2><p class="sub">{e(p["rating"])} stars from {e(p["review_count"])} Google reviews.</p><div class="grid">{reviews}</div></div></section>') if reviews else ""
     options = "".join(f"<option>{e(s['name'])}</option>" for s in p["services"])
     return f"""<!DOCTYPE html>
 <html lang="en"><head>
@@ -101,8 +105,13 @@ label{{font-weight:600;font-size:14px;display:grid;gap:6px}}
 input,select,textarea{{font:inherit;padding:12px 14px;border:1px solid #d6d0c3;border-radius:12px;background:#fdfcfa}}
 .note{{font-size:13px;color:var(--muted)}}
 footer{{background:#111;color:#bbb;padding:36px 20px;font-size:14px}} footer .wrap{{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}}
+.rv{{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}} .rv .stars svg{{width:18px;height:18px}} .rv p{{margin:10px 0}} .rv cite{{color:var(--muted);font-style:normal;font-size:14px}}
+.revcard{{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}}
+.qr{{width:132px;height:132px;border-radius:14px;background:conic-gradient(from 90deg,#111 25%,#fff 0 50%,#111 0 75%,#fff 0) 0 0/22px 22px;border:10px solid #fff;outline:1px solid var(--line)}}
+.owner{{background:var(--accent);color:#111;font-size:14px;text-align:center;padding:8px 14px;font-weight:600}} .owner a{{font-weight:800}}
 .callbar{{display:none}}
 @media(max-width:820px){{
+ .revcard{{grid-template-columns:1fr;justify-items:start}}
  nav{{display:none}} .bar>.btn{{display:none}} .hero .in{{grid-template-columns:1fr;padding:56px 20px 64px}} .two{{grid-template-columns:1fr}}
  section{{padding:56px 20px}}
  .callbar{{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:9;background:var(--brand);padding:10px;gap:10px}}
@@ -110,6 +119,7 @@ footer{{background:#111;color:#bbb;padding:36px 20px;font-size:14px}} footer .wr
 }}
 </style></head><body>
 <div class="concept">Concept preview prepared for <b>{e(p['name'])}</b> by {e(AGENCY)}. Not live, not affiliated, not indexed by search engines.</div>
+<div class="owner">Like it? It can be live in 7 days, with your Google profile cleaned up and review cards for your trucks. Call or text Isaiah: <a href="tel:+17062949691">(706) 294-9691</a></div>
 <header><div class="bar">
  <a class="logo" href="#"><i>{icon(p['hero_icon'])}</i>{e(p['name'])}</a>
  <nav><a href="#services">Services</a><a href="#work">Our work</a><a href="#hours">Hours</a><a href="#quote">{e(p['cta_word'])}</a></nav>
@@ -134,8 +144,10 @@ footer{{background:#111;color:#bbb;padding:36px 20px;font-size:14px}} footer .wr
  <h2>{e(p['services_title'])}</h2><p class="sub">{e(p['services_sub'])}</p>
  <div class="grid">{services}</div>
 </div></section>
+{reviews_sec}
 <section class="why"><div class="wrap"><h2>Why customers call us back</h2><p class="sub">{e(p['why_sub'])}</p><ul>{why}</ul></div></section>
 <section id="work"><div class="wrap"><h2>Recent work</h2><p class="sub">This gallery fills with your own job photos — before and afters work best.</p><div class="gal">{gallery}</div></div></section>
+<section><div class="wrap"><div class="revcard"><div class="qr" role="img" aria-label="Sample QR code"></div><div><h2>Happy with the job? Leave us a review</h2><p class="sub" style="margin:0">Scan the code on our truck or invoice, or tap below. It takes 30 seconds and helps a local business.</p><p style="margin-top:16px"><a class="btn" href="#" onclick="event.preventDefault();this.textContent='Demo only: on the live site this opens your Google review page'">Leave a Google review</a></p></div></div></div></section>
 <section id="hours"><div class="wrap two">
  <div><h2>Hours &amp; service area</h2><table>{hours}</table><div class="areas">{areas}</div></div>
  <form id="quote" onsubmit="event.preventDefault();this.querySelector('.note').textContent='Demo only: on the live site this request goes straight to your phone and inbox.'">

@@ -53,6 +53,14 @@ draft; Deny renames the draft's subject to start with "[DENIED]". Before step 1:
   set Disqualified, Notes "Has a website: <domain> (checked <date>)". A site that
   is thin or broken → keep it, and describe it in "Website today". Also confirm
   the Google review count still meets the rule.
+- **Offer (from 2026-12-30): the Local Leads Plan.** Sell more calls from
+  Google, not "a website". Founding price (first 5 clients) $297 setup, then
+  $97/mo; standard $497 setup + $97/mo; or $0 upfront at $149/mo on a 12-month
+  term. Never quote $600 or $550 again, and never promise a number of leads or
+  rankings. Prioritize tree/stump, HVAC and roofing prospects when choosing
+  which to research and build demos for. Demos may include a `reviews` list in
+  the batch JSON (each {"text","name"}), but only short review text copied
+  word for word from the business's Google listing; leave it out otherwise.
 - **The Google listing's own Website button is the strongest signal.** On
   2026-12-30 Isaiah's browser read the Website button on each lead's Google Maps
   listing: 24 of 55 "no website" leads actually had one there that web searches
@@ -121,8 +129,10 @@ finds the drafts.
    > I built a free mockup of what your site could look like, using your
    > public info: [demo link]
    >
-   > If you like it, I can have it live on your own domain within a week for
-   > $600. No obligation either way.
+   > If you like it, I'll have it live within a week, plus clean up your
+   > Google profile and make review cards for your trucks. Founding price:
+   > $297 setup, then $97/month (cancel anytime), or $0 upfront at $149/month.
+   > No obligation either way.
    >
    > Isaiah Harris · Mikell Digital · (706) 294-9691
    > https://mikell-digital.netlify.app
