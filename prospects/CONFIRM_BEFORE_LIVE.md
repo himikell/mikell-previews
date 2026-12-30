@@ -65,3 +65,13 @@ Confirm with owner before going live:
 - Full service list (site lists only maintenance/inspections, brakes, engine) and whether to mention the '20+ years experience' claim from their site
 - Logo and real shop photos (current site uses stock photos)
 
+## A to Z Tree Service
+Confirm with owner before going live:
+- Google rating 5.0 / 123 reviews from the Google Business Profile (listed as 'A-Z Tree Service, LLC') on 2026-12-30: confirm on Google Maps
+- Address: Google lists 141 Wilkie Road, Inman, SC 29349; own site says Boiling Springs, SC. Demo shows only 'Boiling Springs, SC'
+- Business name spelling: site 'A to Z Tree Service, LLC', Google 'A-Z Tree Service, LLC'
+- Hours: Google says open 24 hours every day; site calls the number a '24/7 emergency line'
+- Owner name (not published by the business)
+- Full service list and whether they want to show prices, years in business or insurance details (none published)
+- Logo and real job photos
+

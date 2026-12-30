@@ -1,0 +1,47 @@
+[
+ {
+  "slug": "a-to-z-tree-service-sc",
+  "name": "A to Z Tree Service",
+  "phone": "(864) 909-6781",
+  "address": "Boiling Springs, SC",
+  "rating": "5.0",
+  "review_count": "123",
+  "hours_short": "Open 24 hours, 7 days",
+  "hours": [
+   ["Monday – Sunday", "Open 24 hours"]
+  ],
+  "areas": ["Greer", "Lyman", "Wellford", "Greenville", "Inman", "Spartanburg", "Chesnee", "Landrum", "Campobello", "Boiling Springs"],
+  "colors": {"brand": "#1f3a2b", "brand2": "#2d5340", "accent": "#e0a030"},
+  "hero_icon": "tree",
+  "eyebrow": "Tree service · Upstate South Carolina",
+  "headline": "Tree removal across the Upstate, day or night.",
+  "lead": "Residential, commercial and emergency tree removal, plus stump removal and trimming, for Greer, Spartanburg, Greenville and nearby towns.",
+  "cta_word": "Request a free estimate",
+  "services_title": "What we do",
+  "services_sub": "The services A to Z lists today, with room to add more.",
+  "services": [
+   {"icon": "tree", "name": "Residential tree removal", "desc": "Tree removal for homeowners, including hazardous trees."},
+   {"icon": "home", "name": "Commercial tree removal", "desc": "Tree removal for businesses and commercial properties."},
+   {"icon": "storm", "name": "Emergency & storm damage", "desc": "Storm damage, fallen trees and emergency cutting, with 24/7 availability and same-day service."},
+   {"icon": "saw", "name": "Stump removal", "desc": "Tree stump removal after the tree comes down."},
+   {"icon": "leaf", "name": "Tree trimming", "desc": "Tree trimming to keep your trees healthy and clear."}
+  ],
+  "why_sub": "A family-owned crew serving the Upstate.",
+  "why": [
+   {"icon": "star", "title": "5.0 stars, 123 Google reviews", "text": "Rated by Upstate customers on Google."},
+   {"icon": "clock", "title": "24/7 emergency line", "text": "Call any time when a tree comes down."},
+   {"icon": "home", "title": "Family owned", "text": "A family-owned and operated tree service."}
+  ],
+  "gallery": ["a recent removal", "storm cleanup", "the crew at work", "a finished yard"],
+  "form_hint": "Your address, the tree(s), and what you need done…",
+  "confirm": [
+   "Google rating 5.0 / 123 reviews from the Google Business Profile (listed as 'A-Z Tree Service, LLC') on 2026-12-30: confirm on Google Maps",
+   "Address: Google lists 141 Wilkie Road, Inman, SC 29349; own site says Boiling Springs, SC. Demo shows only 'Boiling Springs, SC'",
+   "Business name spelling: site 'A to Z Tree Service, LLC', Google 'A-Z Tree Service, LLC'",
+   "Hours: Google says open 24 hours every day; site calls the number a '24/7 emergency line'",
+   "Owner name (not published by the business)",
+   "Full service list and whether they want to show prices, years in business or insurance details (none published)",
+   "Logo and real job photos"
+  ]
+ }
+]
