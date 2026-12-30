@@ -68,8 +68,11 @@ finds the drafts.
 1. **Read the tracker** so you never re-prospect a business already listed
    (any status, including Disqualified and Lost).
 2. **Find 5 new qualified prospects.** Rotate metro areas in this order, picking
-   the first one with fewer than 15 tracker rows: Columbus OH, Augusta GA,
-   Charlotte NC, Atlanta suburbs (Marietta, Lawrenceville), Knoxville TN.
+   the first one with fewer than 60 tracker rows: Columbus OH, Augusta GA,
+   Charlotte NC, Atlanta suburbs (Marietta, Lawrenceville), Knoxville TN,
+   Greenville SC (incl. Greer, Simpsonville, Spartanburg), Columbia SC (incl.
+   Lexington, Irmo), Chattanooga TN (incl. Hixson, Ooltewah). If every metro
+   has 60+ rows, stop prospecting and ask Isaiah to add metros.
    Niches: tree service, roofing, landscaping, auto repair, HVAC, fencing,
    concrete, pressure washing, junk removal. Skip franchises and chains.
    Qualify only if ALL are true:
