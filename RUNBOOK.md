@@ -53,6 +53,15 @@ draft; Deny renames the draft's subject to start with "[DENIED]". Before step 1:
   set Disqualified, Notes "Has a website: <domain> (checked <date>)". A site that
   is thin or broken → keep it, and describe it in "Website today". Also confirm
   the Google review count still meets the rule.
+- **The Google listing's own Website button is the strongest signal.** On
+  2026-12-30 Isaiah's browser read the Website button on each lead's Google Maps
+  listing: 24 of 55 "no website" leads actually had one there that web searches
+  had missed. When you can see a Google listing's website link (in its Google
+  Business Profile page, a cached copy, or a directory that copies it), always
+  try that domain first. A row whose Notes contain "Google listing checked" has
+  already been verified this way: don't undo that result. New rows the task adds
+  can't get that check from here, so write "Google listing not checked yet" in
+  their Notes, so Isaiah knows to look before calling.
 - **Backlog sweep (until done):** every run, recheck up to 20 "Researching"
   call-desk rows whose Notes don't contain "Website rechecked", highest rating x
   reviews first, using the check above. Append "Website rechecked <date>" to the
