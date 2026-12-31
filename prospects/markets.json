@@ -1,0 +1,568 @@
+{
+ "note": "National market rotation. Pick the metros with the fewest tracker rows. Never prospect hold states for calls until Isaiah clears them.",
+ "markets": [
+  {
+   "metro": "Augusta",
+   "state": "GA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Atlanta suburbs (Marietta, Lawrenceville)",
+   "state": "GA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Macon",
+   "state": "GA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Savannah",
+   "state": "GA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Columbus GA",
+   "state": "GA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Athens GA",
+   "state": "GA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Albany GA",
+   "state": "GA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Gainesville GA",
+   "state": "GA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Columbia SC",
+   "state": "SC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Greenville SC",
+   "state": "SC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Charleston SC",
+   "state": "SC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Myrtle Beach",
+   "state": "SC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Spartanburg",
+   "state": "SC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Florence SC",
+   "state": "SC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Rock Hill",
+   "state": "SC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Charlotte",
+   "state": "NC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Raleigh",
+   "state": "NC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Greensboro",
+   "state": "NC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Winston-Salem",
+   "state": "NC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Fayetteville NC",
+   "state": "NC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Wilmington NC",
+   "state": "NC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Asheville",
+   "state": "NC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Hickory",
+   "state": "NC",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Knoxville",
+   "state": "TN",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Chattanooga",
+   "state": "TN",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Johnson City / Kingsport",
+   "state": "TN",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Nashville suburbs (Murfreesboro, Franklin)",
+   "state": "TN",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Memphis",
+   "state": "TN",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Clarksville",
+   "state": "TN",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Jackson TN",
+   "state": "TN",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Columbus OH",
+   "state": "OH",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Dayton",
+   "state": "OH",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Toledo",
+   "state": "OH",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Akron",
+   "state": "OH",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Canton",
+   "state": "OH",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Cincinnati suburbs",
+   "state": "OH",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Richmond",
+   "state": "VA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Roanoke",
+   "state": "VA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Norfolk / Chesapeake",
+   "state": "VA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Lynchburg",
+   "state": "VA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Fredericksburg",
+   "state": "VA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Charleston WV",
+   "state": "WV",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Huntington WV",
+   "state": "WV",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Morgantown",
+   "state": "WV",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Lexington KY",
+   "state": "KY",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Louisville",
+   "state": "KY",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Harrisburg",
+   "state": "PA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Lancaster PA",
+   "state": "PA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Allentown",
+   "state": "PA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Scranton",
+   "state": "PA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Erie",
+   "state": "PA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Pittsburgh suburbs",
+   "state": "PA",
+   "tz": "America/New_York"
+  },
+  {
+   "metro": "Grand Rapids",
+   "state": "MI",
+   "tz": "America/Detroit"
+  },
+  {
+   "metro": "Lansing",
+   "state": "MI",
+   "tz": "America/Detroit"
+  },
+  {
+   "metro": "Kalamazoo",
+   "state": "MI",
+   "tz": "America/Detroit"
+  },
+  {
+   "metro": "Flint",
+   "state": "MI",
+   "tz": "America/Detroit"
+  },
+  {
+   "metro": "Ann Arbor",
+   "state": "MI",
+   "tz": "America/Detroit"
+  },
+  {
+   "metro": "Indianapolis suburbs",
+   "state": "IN",
+   "tz": "America/Indiana/Indianapolis"
+  },
+  {
+   "metro": "Fort Wayne",
+   "state": "IN",
+   "tz": "America/Indiana/Indianapolis"
+  },
+  {
+   "metro": "Evansville",
+   "state": "IN",
+   "tz": "America/Indiana/Indianapolis"
+  },
+  {
+   "metro": "South Bend",
+   "state": "IN",
+   "tz": "America/Indiana/Indianapolis"
+  },
+  {
+   "metro": "Birmingham",
+   "state": "AL",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Huntsville",
+   "state": "AL",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Montgomery",
+   "state": "AL",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Mobile",
+   "state": "AL",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Tuscaloosa",
+   "state": "AL",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Jackson MS",
+   "state": "MS",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Gulfport / Biloxi",
+   "state": "MS",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Hattiesburg",
+   "state": "MS",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Baton Rouge",
+   "state": "LA",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Lafayette LA",
+   "state": "LA",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Shreveport",
+   "state": "LA",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Little Rock",
+   "state": "AR",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Fayetteville AR",
+   "state": "AR",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Fort Smith",
+   "state": "AR",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Springfield MO",
+   "state": "MO",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Kansas City suburbs",
+   "state": "MO",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "St. Louis suburbs",
+   "state": "MO",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Columbia MO",
+   "state": "MO",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "San Antonio",
+   "state": "TX",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Austin suburbs",
+   "state": "TX",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Fort Worth suburbs",
+   "state": "TX",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Houston suburbs",
+   "state": "TX",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Waco",
+   "state": "TX",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Tyler",
+   "state": "TX",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Lubbock",
+   "state": "TX",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Corpus Christi",
+   "state": "TX",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Killeen",
+   "state": "TX",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Des Moines",
+   "state": "IA",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Cedar Rapids",
+   "state": "IA",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Davenport",
+   "state": "IA",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Madison",
+   "state": "WI",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Green Bay",
+   "state": "WI",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Milwaukee suburbs",
+   "state": "WI",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Minneapolis suburbs",
+   "state": "MN",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Rochester MN",
+   "state": "MN",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Peoria",
+   "state": "IL",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Springfield IL",
+   "state": "IL",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Rockford",
+   "state": "IL",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Wichita",
+   "state": "KS",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Topeka",
+   "state": "KS",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Omaha",
+   "state": "NE",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Lincoln",
+   "state": "NE",
+   "tz": "America/Chicago"
+  },
+  {
+   "metro": "Phoenix suburbs (Mesa, Chandler)",
+   "state": "AZ",
+   "tz": "America/Phoenix"
+  },
+  {
+   "metro": "Tucson",
+   "state": "AZ",
+   "tz": "America/Phoenix"
+  },
+  {
+   "metro": "Albuquerque",
+   "state": "NM",
+   "tz": "America/Denver"
+  },
+  {
+   "metro": "Boise",
+   "state": "ID",
+   "tz": "America/Boise"
+  },
+  {
+   "metro": "Las Vegas suburbs",
+   "state": "NV",
+   "tz": "America/Los_Angeles"
+  },
+  {
+   "metro": "Reno",
+   "state": "NV",
+   "tz": "America/Los_Angeles"
+  },
+  {
+   "metro": "Salem OR",
+   "state": "OR",
+   "tz": "America/Los_Angeles"
+  },
+  {
+   "metro": "Eugene",
+   "state": "OR",
+   "tz": "America/Los_Angeles"
+  }
+ ],
+ "hold_states": {
+  "UT": "state Do Not Call list without a clear business-to-business exemption",
+  "CO": "state Do Not Call list has been held to protect home-based businesses",
+  "NY": "telemarketer registration; business-call exemption not confirmed",
+  "NJ": "telemarketer license and bond; business-call exemption not confirmed",
+  "ME": "telemarketer license; business-call exemption not confirmed",
+  "OK": "telemarketer license; business-call exemption not confirmed"
+ }
+}

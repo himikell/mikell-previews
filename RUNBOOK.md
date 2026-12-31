@@ -80,16 +80,29 @@ Every outreach subject must contain the words "website mockup" (the template
 already does; follow-ups reply in the same thread). That is how the dashboard
 finds the drafts.
 
+## Calling rules (all states)
+
+- Call only the business's own listed number, about the business. Dial by
+  hand: no autodialers, no prerecorded messages, no texts unless the owner
+  agreed on the call.
+- Call between 8 AM and 8 PM in the owner's local time (the call desk shows it).
+- If anyone asks not to be called again, log "Don't call again" on the desk.
+  The desk hides it for good. Also set its tracker row to "Lost" with Notes
+  "Do not call". The run must never draft an email to a row marked that way.
+
 ## Steps
 
 1. **Read the tracker** so you never re-prospect a business already listed
    (any status, including Disqualified and Lost).
-2. **Find 5 new qualified prospects.** Rotate metro areas in this order, picking
-   the first one with fewer than 60 tracker rows: Columbus OH, Augusta GA,
-   Charlotte NC, Atlanta suburbs (Marietta, Lawrenceville), Knoxville TN,
-   Greenville SC (incl. Greer, Simpsonville, Spartanburg), Columbia SC (incl.
-   Lexington, Irmo), Chattanooga TN (incl. Hixson, Ooltewah). If every metro
-   has 60+ rows, stop prospecting and ask Isaiah to add metros.
+2. **Find leads across the country.** Each run, target **10 new qualified
+   prospects** (published email, demo built) and **up to 20 new phone-only
+   leads**. Use `prospects/markets.json`: count tracker rows per metro (match
+   on the Address column) and work the **3 metros with the fewest rows**, so
+   every run covers new ground. Never prospect in the `hold_states` listed
+   there. Every Address must end with the 2-letter state, e.g. "Macon, GA", so
+   the call desk can work out the owner's local time. If a run is cut short,
+   save what you have: tracker rows first, then demos, in one commit and push
+   (each push is a Netlify deploy, so never push more than once per run).
    Niches: tree service, roofing, landscaping, auto repair, HVAC, fencing,
    concrete, pressure washing, junk removal. Skip franchises and chains.
    Qualify only if ALL are true:
