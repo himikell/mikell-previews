@@ -8,8 +8,8 @@ This is the procedure for the scheduled midday run. Follow it exactly. The owner
 - Agency: **Mikell Digital**, website https://mikell-digital.netlify.app
 - Phone (706) 294-9691 · email isaiahh1008@gmail.com
 - Mailing address for email footers (CAN-SPAM): 4512 Tarragona Ave, Augusta, GA 30906
-- Offer: Starter Site $600 ($300 deposit + $300 at launch, or $550 paid in full);
-  optional Care Plan $39/month.
+- Offer: Local Leads Plan (see "Offer (from 2026-12-30)" below). Stripe
+  products for the old Starter Site and Care Plan are archived.
 - Repo: `himikell/mikell-previews`. Netlify publishes `public/` to
   mikell-digital.netlify.app on every push to `main` (about 1 minute).
 - Demos live at `https://mikell-digital.netlify.app/preview/<slug>/`.
