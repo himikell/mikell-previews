@@ -84,3 +84,12 @@ Confirm with owner before going live:
 - Full service list, warranty terms and financing details
 - Logo and real job photos
 
+## JT Contracting
+Confirm with owner before going live:
+- Website: the Google listing links only to Google's free profile page, but the email domain and Birdeye point to jtcontractingllc.com, which could not be loaded on 2027-01-01: open it before approving the email
+- Review count: Google profile page shows 4.8/50 (Birdeye counts 58 Google reviews): confirm on Google Maps
+- Service area towns beyond New Haven
+- Owner name (email is justin@; reviews mention Clint)
+- Whether 24-hour availability should be advertised
+- Logo and real job photos
+

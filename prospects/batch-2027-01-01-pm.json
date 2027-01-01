@@ -1,0 +1,43 @@
+[
+ {
+  "slug": "jt-contracting-new-haven",
+  "name": "JT Contracting",
+  "phone": "(260) 465-2578",
+  "address": "18704 Slusher Rd, New Haven, IN 46774",
+  "rating": "4.8",
+  "review_count": "50",
+  "hours_short": "Open 24 hours, 7 days",
+  "hours": [["Monday – Sunday", "Open 24 hours"]],
+  "areas": ["New Haven", "Fort Wayne area"],
+  "colors": {"brand": "#22303f", "brand2": "#34495e", "accent": "#e07b2a"},
+  "hero_icon": "home",
+  "eyebrow": "Roofing · Siding · Remodeling · New Haven, IN",
+  "headline": "Metal and shingle roofs for New Haven homes.",
+  "lead": "Roof installation, repair and storm-damage work, plus siding, gutters, windows and remodeling.",
+  "cta_word": "Request a free estimate",
+  "services_title": "What we do",
+  "services_sub": "The services JT Contracting lists today, with room to add more.",
+  "services": [
+   {"icon": "home", "name": "Metal & shingle roofing", "desc": "Roof installation and repair, metal or shingle."},
+   {"icon": "storm", "name": "Storm damage", "desc": "Roofing repairs after storm damage."},
+   {"icon": "shield", "name": "Siding, gutters & windows", "desc": "Siding installation, gutters, and window installation and replacement."},
+   {"icon": "wrench", "name": "Remodeling & additions", "desc": "Kitchen and bathroom remodels, additions and new construction."}
+  ],
+  "why_sub": "A local New Haven contractor.",
+  "why": [
+   {"icon": "star", "title": "4.8 stars, 50 Google reviews", "text": "Rated by homeowners in the New Haven area."},
+   {"icon": "clock", "title": "Open 24 hours", "text": "Listed as open 24 hours, 7 days a week."},
+   {"icon": "home", "title": "Local to New Haven", "text": "Based on Slusher Rd in New Haven, Indiana."}
+  ],
+  "gallery": ["a finished metal roof", "a shingle roof up close", "siding or gutter work", "a remodel"],
+  "form_hint": "Your address, what you need (roof, siding, remodel), and the best time to reach you…",
+  "confirm": [
+   "Website: the Google listing links only to Google's free profile page, but the email domain and Birdeye point to jtcontractingllc.com, which could not be loaded on 2027-01-01: open it before approving the email",
+   "Review count: Google profile page shows 4.8/50 (Birdeye counts 58 Google reviews): confirm on Google Maps",
+   "Service area towns beyond New Haven",
+   "Owner name (email is justin@; reviews mention Clint)",
+   "Whether 24-hour availability should be advertised",
+   "Logo and real job photos"
+  ]
+ }
+]
