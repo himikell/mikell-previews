@@ -75,3 +75,12 @@ Confirm with owner before going live:
 - Full service list and whether they want to show prices, years in business or insurance details (none published)
 - Logo and real job photos
 
+## Roofing Renovations
+Confirm with owner before going live:
+- Rating: Birdeye shows 4.9 overall from 151 reviews, 117 of them Google (no Google-only star figure shown): confirm both on Google Maps
+- Website: own Google Sites page (sites.google.com/view/roofingrenovations) is thin (~200-250 words, 1 job photo, no form) and links to roofingrenovationstn.com, which could not be loaded or found indexed on 2027-01-01: open it before approving the email
+- Hours (none published)
+- Owner name (email is shane@; not otherwise published)
+- Full service list, warranty terms and financing details
+- Logo and real job photos
+

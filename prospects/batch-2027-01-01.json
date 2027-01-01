@@ -1,0 +1,45 @@
+[
+ {
+  "slug": "roofing-renovations-murfreesboro",
+  "name": "Roofing Renovations",
+  "phone": "(615) 556-0457",
+  "address": "1743 Breckenridge Dr, Murfreesboro, TN 37129",
+  "rating": "4.9",
+  "review_count": "117",
+  "hours_short": "Call for scheduling",
+  "hours": [
+   ["Scheduling", "Call (615) 556-0457"]
+  ],
+  "areas": ["Murfreesboro", "Surrounding areas"],
+  "colors": {"brand": "#1d2b3a", "brand2": "#2e4257", "accent": "#d9822b"},
+  "hero_icon": "home",
+  "eyebrow": "Roofing · Murfreesboro, TN",
+  "headline": "Roof replacement and repair for the greater Murfreesboro area.",
+  "lead": "Warrantied roof replacement and roof repair for homes in Murfreesboro and surrounding areas, with financing available for qualified customers.",
+  "cta_word": "Request a free estimate",
+  "services_title": "What we do",
+  "services_sub": "The services Roofing Renovations lists today, with room to add more.",
+  "services": [
+   {"icon": "home", "name": "Roof replacement", "desc": "Full roof replacement for homes in the Murfreesboro area."},
+   {"icon": "wrench", "name": "Roof repair", "desc": "Repairs to get an existing roof back in shape."},
+   {"icon": "shield", "name": "Warrantied service", "desc": "Roofing work backed by a warranty."},
+   {"icon": "gauge", "name": "Financing", "desc": "Financing available for qualified customers."}
+  ],
+  "why_sub": "A local Murfreesboro roofer.",
+  "why": [
+   {"icon": "star", "title": "4.9 stars, 117 Google reviews", "text": "Rated by Murfreesboro-area homeowners."},
+   {"icon": "shield", "title": "Warrantied work", "text": "Replacement and repair backed by a warranty."},
+   {"icon": "home", "title": "Local to Murfreesboro", "text": "Based on Breckenridge Dr and serving the surrounding areas."}
+  ],
+  "gallery": ["a finished roof", "a repair up close", "the crew at work", "before and after"],
+  "form_hint": "Your address, what's going on with the roof, and the best time to reach you…",
+  "confirm": [
+   "Rating: Birdeye shows 4.9 overall from 151 reviews, 117 of them Google (no Google-only star figure shown): confirm both on Google Maps",
+   "Website: own Google Sites page (sites.google.com/view/roofingrenovations) is thin (~200-250 words, 1 job photo, no form) and links to roofingrenovationstn.com, which could not be loaded or found indexed on 2027-01-01: open it before approving the email",
+   "Hours (none published)",
+   "Owner name (email is shane@; not otherwise published)",
+   "Full service list, warranty terms and financing details",
+   "Logo and real job photos"
+  ]
+ }
+]
