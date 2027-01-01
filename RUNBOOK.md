@@ -53,6 +53,15 @@ draft; Deny renames the draft's subject to start with "[DENIED]". Before step 1:
   set Disqualified, Notes "Has a website: <domain> (checked <date>)". A site that
   is thin or broken → keep it, and describe it in "Website today". Also confirm
   the Google review count still meets the rule.
+- **Warm leads (site listed but not loadable), from 2027-01-01:** when a
+  business meets the rating and review rule and has a phone, but its listed
+  domain can't be loaded from the run, do NOT disqualify it. Add it as
+  "Researching", Next step "Call", Notes starting "phone only. WARM LEAD (site
+  unverified):", then the domain and this pitch: open the site before calling;
+  down or thin → pitch the full Local Leads Plan; working → pitch upkeep (they
+  keep their site, and the monthly plan covers site upkeep, Google profile
+  upkeep, review cards and a monthly report). No demo and no email for these.
+  Never promise a number of leads or rankings.
 - **Offer (from 2026-12-30): the Local Leads Plan.** Sell more calls from
   Google, not "a website". Founding price (first 5 clients) $297 setup, then
   $97/mo; standard $497 setup + $97/mo; or $0 upfront at $149/mo on a 12-month
